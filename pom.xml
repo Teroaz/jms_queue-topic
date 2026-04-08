@@ -19,7 +19,7 @@
             <groupId>org.apache.activemq</groupId>
             <artifactId>activemq-all</artifactId>
             <!-- I'm aware of CVEs but it's for education purpose, Dw -->
-            <version>5.12.0</version>
+            <version>5.19.3</version>
         </dependency>
     </dependencies>
 
